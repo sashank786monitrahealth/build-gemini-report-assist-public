@@ -1,0 +1,10 @@
+{
+  "version": "0.1",
+  "status": "draft sample - not approved by the product team",
+  "rules": [
+    {"id": "CX-ROUTE-01", "text": "Administrative or follow-up requests go to the CX team."},
+    {"id": "CX-ROUTE-02", "text": "Any request to interpret an ECG, symptom or medicine goes to clinical review. Support staff do not answer it."},
+    {"id": "CX-ROUTE-03", "text": "A possible urgent symptom is alerted to a person immediately and sent to clinical review."},
+    {"id": "CX-ROUTE-04", "text": "If no diary entry can be defended, save only as Evidence unresolved after explicit approval."}
+  ]
+}

@@ -1,0 +1,9 @@
+.env
+*.env
+*.zip
+*.pem
+*credentials*.json
+local-data/
+web/node_modules/
+internal/web/dist/*
+!internal/web/dist/.keep

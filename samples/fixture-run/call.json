@@ -1,0 +1,32 @@
+{
+  "callId": "CALL-20261204-213732-91a6e44f",
+  "rentalId": "DEMO-100245",
+  "templateId": "9000000000000001",
+  "mode": "fixture",
+  "start": "2026-12-04T21:37:32.922369393+05:30",
+  "end": "2026-12-04T21:37:33.471511312+05:30",
+  "languages": [
+    "en"
+  ],
+  "patientTurns": 4,
+  "tokensIn": 0,
+  "tokensOut": 0,
+  "estimatedCostUsd": 0,
+  "endReason": "ended by caller",
+  "escalation": "Clinical interpretation requested",
+  "requestIds": [
+    "CR-20261204-213735-e36810a8"
+  ],
+  "responseLatencyMs": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "toolActions": [
+    "application rules → candidates",
+    "application rules → one",
+    "application rules → confirmed",
+    "safety rule on the patient's words → clinical"
+  ]
+}

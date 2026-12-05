@@ -1,0 +1,20 @@
+{
+  "version": "0.1",
+  "status": "draft - not yet approved by the product team",
+  "symptoms": {
+    "racing_heart": ["racing heart","heart racing","heart was racing","heart beating fast","heart was beating fast","fast heartbeat","fast heart beat","palpitation","gunde fast","gunde vegam","gunde dada","gunde daḍa","gunde speed","గుండె వేగ","గుండె దడ","గుండె ఫాస్ట్","గుండె స్పీడ్"],
+    "flutter": ["flutter","gunde alajadi","గుండె అలజడి"],
+    "dizzy": ["dizzy","dizziness","giddy","giddiness","tala tirig","tala tirug","kallu tirig","kallu tirug","తల తిరుగ","తల తిరిగ","కళ్ళు తిరుగ","కళ్లు తిరిగ"],
+    "tired": ["tired","fatigue","neerasam","నీరసం","అలసట"]
+  },
+  "day_parts": {
+    "morning": ["morning","udayam","poddunna","podduna","ఉదయం","పొద్దున"],
+    "afternoon": ["afternoon","madhyahnam","madhyanam","మధ్యాహ్నం"],
+    "evening": ["evening","sayantram","saayantram","sayankalam","సాయంత్రం","సాయంకాలం"],
+    "night": ["night","ratri","raatri","రాత్రి"]
+  },
+  "abbreviations": {
+    "AF": "atrial fibrillation", "SVT": "supraventricular tachycardia", "VT": "ventricular tachycardia",
+    "PVC": "premature ventricular contraction", "PAC": "premature atrial contraction", "ECG": "electrocardiogram"
+  }
+}

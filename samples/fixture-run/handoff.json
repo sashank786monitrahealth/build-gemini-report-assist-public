@@ -1,0 +1,47 @@
+{
+  "requestId": "CR-20261204-213735-e36810a8",
+  "queue": "Clinical review",
+  "approvedAt": "2026-12-04T21:37:35.446495741+05:30",
+  "evidence": "linked",
+  "stripLink": "/api/staff/strip/DEMO-100245/9000000000000001/1780931052000000",
+  "reportLink": "/api/staff/report/DEMO-100245/9000000000000001",
+  "draft": {
+    "id": "DR-20261204-213733-cfd49ca9",
+    "callId": "CALL-20261204-213732-91a6e44f",
+    "rentalId": "DEMO-100245",
+    "templateId": "9000000000000001",
+    "version": 1,
+    "status": "approved",
+    "urgent": false,
+    "ruleId": "CX-ROUTE-02",
+    "reason": "Clinical interpretation requested",
+    "questions": [
+      "Was this AF?"
+    ],
+    "entry": {
+      "rentalId": "DEMO-100245",
+      "templateId": "9000000000000001",
+      "episodeId": "1780931052000000",
+      "row": "2",
+      "words": "Heart beating fast after dinner",
+      "language": "en",
+      "localTime": "Mon 8 Jun 2026, 8:34:12 PM IST",
+      "hasStrip": true,
+      "concepts": [
+        "racing_heart"
+      ],
+      "at": "2026-06-08T20:34:12+05:30"
+    },
+    "repNote": "",
+    "review": {
+      "ruleId": "CX-ROUTE-02",
+      "rule": "Any request to interpret an ECG, symptom or medicine goes to clinical review. Support staff do not answer it.",
+      "complete": true,
+      "missing": [],
+      "by": "application rules (no model)"
+    },
+    "createdAt": "2026-12-04T21:37:33.369131331+05:30",
+    "updatedAt": "2026-12-04T21:37:33.471757128+05:30",
+    "requestId": "CR-20261204-213735-e36810a8"
+  }
+}

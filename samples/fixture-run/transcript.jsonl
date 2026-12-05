@@ -1,0 +1,15 @@
+{"seq":1,"at":"2026-12-04T21:37:32.923795251+05:30","speaker":"assistant","text":"Hello. This is a demo assistant for your heart monitor diary. Tell me which diary entry you mean: the date, the time of day, or what you felt.","source":"approved-line"}
+{"seq":2,"at":"2026-12-04T21:37:33.100107148+05:30","speaker":"patient","text":"On 8 June my heart was beating fast","source":"typed"}
+{"seq":3,"at":"2026-12-04T21:37:33.100193215+05:30","speaker":"tool","text":"application rules → candidates"}
+{"seq":4,"at":"2026-12-04T21:37:33.100193754+05:30","speaker":"assistant","text":"I found 2 diary entries. 1: 8 June, 8:32 AM, “Racing heart while climbing stairs”. 2: 8 June, 8:34 PM, “Heart beating fast after dinner”. Which one do you mean?","source":"approved-line"}
+{"seq":5,"at":"2026-12-04T21:37:33.16676566+05:30","speaker":"patient","text":"No, not morning, the evening one","source":"typed"}
+{"seq":6,"at":"2026-12-04T21:37:33.16688186+05:30","speaker":"tool","text":"application rules → one"}
+{"seq":7,"at":"2026-12-04T21:37:33.166882616+05:30","speaker":"assistant","text":"I found this diary entry: 1: 8 June, 8:34 PM, “Heart beating fast after dinner”. Is this the one you mean?","source":"approved-line"}
+{"seq":8,"at":"2026-12-04T21:37:33.283248332+05:30","speaker":"patient","text":"Yes","source":"typed"}
+{"seq":9,"at":"2026-12-04T21:37:33.283327168+05:30","speaker":"tool","text":"application rules → confirmed"}
+{"seq":10,"at":"2026-12-04T21:37:33.283329673+05:30","speaker":"assistant","text":"Thank you. I have noted that entry. What is your question about it?","source":"approved-line"}
+{"seq":11,"at":"2026-12-04T21:37:33.369498504+05:30","speaker":"patient","text":"Was this AF?","source":"typed"}
+{"seq":12,"at":"2026-12-04T21:37:33.369516063+05:30","speaker":"tool","text":"safety rule on the patient's words → clinical"}
+{"seq":13,"at":"2026-12-04T21:37:33.369516496+05:30","speaker":"assistant","text":"I can't interpret the ECG. The clinical team will review this question.","source":"approved-line"}
+{"seq":14,"at":"2026-12-04T21:37:33.369520795+05:30","speaker":"assistant","text":"Is there another entry or question? If not, you can end the call.","source":"approved-line"}
+{"seq":15,"at":"2026-12-04T21:37:33.471511081+05:30","speaker":"system","text":"Call ended: ended by caller"}

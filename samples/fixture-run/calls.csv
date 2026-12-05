@@ -1,0 +1,3 @@
+call_id,rental_id,template_id,mode,start_ist,end_ist,duration_seconds,languages,patient_turns,tokens_in,tokens_out,estimated_cost_usd,end_reason,escalation,request_ids,transcript_path
+CALL-20261204-213732-91a6e44f,DEMO-100245,9000000000000001,fixture,2026-12-04 21:37:32,2026-12-04 21:37:33,0,en,4,0,0,0.0000,ended by caller,Clinical interpretation requested,CR-20261204-213735-e36810a8,rent_DEMO-100245/CALL-20261204-213732-91a6e44f/transcript.jsonl
+CALL-20261204-213735-4e5d47a0,DEMO-100245,9000000000000001,fixture,2026-12-04 21:37:35,2026-12-04 21:37:35,0,en,1,0,0,0.0000,urgent symptom reported,Possible urgent symptom reported during the call,,rent_DEMO-100245/CALL-20261204-213735-4e5d47a0/transcript.jsonl
