@@ -1,4 +1,4 @@
-# upBeat® Report Assist
+# Report Assist
 
 Build with Google Gemini, **Challenge 3: Customer and Frontline Voice Agents** · Team upBeat AI
 (Sashank Bhogu, team leader; Sai Sreekar Shesham)
